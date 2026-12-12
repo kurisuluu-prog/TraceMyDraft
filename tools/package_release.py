@@ -16,6 +16,7 @@ EXTRA = (
     "tools/package_release.py", "tests/test_release.py", "examples/demo.html",
     "docs/assets/compare.png", "docs/assets/trail.png",
     ".github/workflows/test.yml", ".github/ISSUE_TEMPLATE/bug.md", ".github/ISSUE_TEMPLATE/idea.md",
+    ".github/PULL_REQUEST_TEMPLATE.md", "CODE_OF_CONDUCT.md",
 )
 # These two screenshots were reviewed against the fictional sample, never a real bookshelf.
 PREVIEWS = {

@@ -22,6 +22,8 @@ Drafts, preferences and generated pages are plain local files. Back them up priv
 
 Beta with Windows and Python 3.12 as the primary verification environment. One writer per book at a time. Runtime and tests use the Python standard library. See [contributing](CONTRIBUTING.md) for offline checks.
 
+Before upgrading, back up the entire writing folder, including hidden files. Unpack the new version in a separate directory. Check its migration instructions before moving any work. See the [upgrade guide](workflows/升级与兼容.md) and [changelog](CHANGELOG.md) in Chinese.
+
 ## License
 
 Development and documentation used AI assistance from Codex and Qoder. The code, documentation and fictional example are distributed under [MIT](LICENSE). The 22 upstream prompt templates retain their [original MIT notice](LICENSES/show-me-the-story-MIT.txt). See [third-party notices](THIRD_PARTY_NOTICES.md). The software license does not apply to your personal writing or conversations.

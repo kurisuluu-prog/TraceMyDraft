@@ -11,7 +11,7 @@ from verify_prompts import verify
 TOOLS = ("build_variables", "check_state", "check_vars", "commit_revision", "common",
          "count_words", "export_bundle", "lock", "migrate_legacy", "para_index",
          "scene", "snapshot", "verify_prompts", "providers", "cloud_writer", "journey", "dialogue", "critique", "craft", "reader", "bookshelf", "demo")
-GUIDES = ("保存与版本","创作","工具","恢复与交接","云端代写","创作轨迹","偏好与长篇规划","写作与审读","参考与升级")
+GUIDES = ("保存与版本","创作","工具","恢复与交接","云端代写","创作轨迹","偏好与长篇规划","写作与审读","参考与升级","升级与兼容")
 
 TESTS = ("support", "test_creation", "test_handoff", "test_portable", "test_sequences",
          "test_cloud", "test_journey", "test_editing", "test_craft", "test_reader", "test_transfer")
@@ -23,7 +23,7 @@ def toolkit():
     verify()
     files=[ROOT/"打开作者书架.cmd", ROOT/"README.md", ROOT/"AGENTS.md", ROOT/".gitignore", ROOT/".gitattributes",
            ROOT/"LICENSE", ROOT/UPSTREAM_LICENSE, ROOT/"THIRD_PARTY_NOTICES.md",
-           ROOT/"README.en.md", ROOT/"SECURITY.md", ROOT/"CONTRIBUTING.md",
+           ROOT/"README.en.md", ROOT/"SECURITY.md", ROOT/"CONTRIBUTING.md", ROOT/"CHANGELOG.md",
            PROMPTS/"INDEX.md", PROMPTS/"baseline.json", PROMPTS/"variables.json"]
     files.extend(PROMPTS/(name+".md") for name in datafile(PROMPTS/"baseline.json"))
     files.extend(ROOT/"tools"/(name+".py") for name in TOOLS)

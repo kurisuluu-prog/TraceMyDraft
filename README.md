@@ -2,7 +2,7 @@
 
 **和 Agent 聊天写小说，随时翻回那个改变故事的瞬间。**
 
-[English](README.en.md) · [虚构演示](examples/demo.html) · [Agent 入口](AGENTS.md) · [隐私说明](SECURITY.md) · [MIT](LICENSE)
+[English](README.en.md) · [虚构演示](examples/demo.html) · [Agent 入口](AGENTS.md) · [升级与限制](workflows/升级与兼容.md) · [更新记录](CHANGELOG.md) · [隐私说明](SECURITY.md) · [MIT](LICENSE)
 
 > 「别叫爸了。她等了七年，总该有点怨气。」
 >

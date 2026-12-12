@@ -15,6 +15,17 @@ from package_release import NAME, archive, files_for_release, validate
 
 
 class Attribution(Case):
+    def test_upgrade_docs_are_portable_but_community_files_stay_in_source(self):
+        guides = {"CHANGELOG.md", "workflows/升级与兼容.md"}
+        community = {"CODE_OF_CONDUCT.md", ".github/PULL_REQUEST_TEMPLATE.md"}
+        source = files_for_release()
+        self.assertTrue((guides | community).issubset(source))
+        for mode in ("toolkit", "handoff"):
+            with self.subTest(mode=mode):
+                files = contents(self.book, mode)
+                self.assertTrue(guides.issubset(files))
+                self.assertTrue(community.isdisjoint(files))
+
     def test_notices_travel_with_the_tools(self):
         for mode in ("handoff", "toolkit"):
             files = contents(self.book, mode)
@@ -87,5 +98,6 @@ class Distribution(unittest.TestCase):
             if shutil.which("git"):
                 subprocess.run(["git", "init", "-q"], cwd=root, check=True)
                 result = subprocess.run(["git", "check-ignore", "-z", "--stdin"], cwd=root,
-                                        input=("\0".join(dummy) + "\0").encode(), check=True, capture_output=True)
+                                        input=("\0".join((*dummy, "CHANGELOG.md", "CODE_OF_CONDUCT.md")) + "\0").encode(),
+                                        check=True, capture_output=True)
                 self.assertEqual(set(result.stdout.decode().strip("\0").split("\0")), set(dummy))
