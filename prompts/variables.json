@@ -1,0 +1,646 @@
+[
+  {
+    "name": "AcceptedSummaries",
+    "templates": [
+      "foreshadow_outline_consistency",
+      "outline_character_check"
+    ],
+    "source": "已定稿章摘要",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "AuthorRequirements",
+    "templates": [
+      "book_roadmap"
+    ],
+    "source": "作者修订要求",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "ChapterContent",
+    "templates": [
+      "chapter_summary",
+      "fact_check",
+      "foreshadow_update",
+      "import_chapter_analysis",
+      "memory_update"
+    ],
+    "source": "章节正文，仅 memory_update 使用编号副本",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ChapterNum",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "foreshadow_update",
+      "import_chapter_analysis",
+      "memory_update",
+      "outline_consistency_check",
+      "transition_smoothing",
+      "writing_conflict_analysis"
+    ],
+    "source": "目标章序",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ChapterOutline",
+    "templates": [
+      "chapter_writing",
+      "fact_check",
+      "memory_update",
+      "outline_consistency_check",
+      "transition_smoothing",
+      "writing_conflict_analysis"
+    ],
+    "source": "本章场景目标与可见章纲",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ChapterTitle",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "foreshadow_update",
+      "import_chapter_analysis",
+      "memory_update",
+      "outline_consistency_check",
+      "transition_smoothing",
+      "writing_conflict_analysis"
+    ],
+    "source": "章节索引中的标题",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ChapterTitles",
+    "templates": [
+      "import_meta_analysis"
+    ],
+    "source": "导入章节标题列表",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "CharacterContext",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing"
+    ],
+    "source": "视角人物当下的认知记录",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "CharacterList",
+    "templates": [
+      "continuation_outline_generation",
+      "outline_revision"
+    ],
+    "source": "已登记角色与约束",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "ConsistencyReport",
+    "templates": [
+      "book_roadmap"
+    ],
+    "source": "全书一致性报告",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ContentExcerpt",
+    "templates": [
+      "writing_conflict_analysis"
+    ],
+    "source": "冲突相关段落",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "CorePrompt",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "continuation_outline_generation",
+      "foreshadow_planning"
+    ],
+    "source": "作者确认的写作要求",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "CurrentOutline",
+    "templates": [
+      "outline_revision"
+    ],
+    "source": "当前完整大纲",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "DiagnosisReport",
+    "templates": [
+      "book_roadmap"
+    ],
+    "source": "全书诊断报告",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ExistingMemory",
+    "templates": [
+      "memory_update"
+    ],
+    "source": "已有事实及编号",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "ExistingOutline",
+    "templates": [
+      "continuation_outline_generation"
+    ],
+    "source": "当前已有分章大纲",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "ExistingSummaries",
+    "templates": [
+      "settings_reconciliation"
+    ],
+    "source": "正式章摘要",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "FailedIssues",
+    "templates": [
+      "writing_conflict_analysis"
+    ],
+    "source": "历次核查失败项",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "Foreshadows",
+    "templates": [
+      "chapter_writing",
+      "foreshadow_outline_consistency",
+      "foreshadow_update",
+      "writing_conflict_analysis"
+    ],
+    "source": "已允许显露的线索，审查时为完整台账",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "FullText",
+    "templates": [
+      "book_consistency_check",
+      "book_diagnosis"
+    ],
+    "source": "待审全书或本卷正文",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "History",
+    "templates": [
+      "history_compression"
+    ],
+    "source": "需要压缩的历史",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "HistorySummary",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "fact_check",
+      "foreshadow_update",
+      "outline_consistency_check",
+      "writing_conflict_analysis"
+    ],
+    "source": "本场可见前情及同批已写草稿摘要",
+    "required": true,
+    "when_missing": "首章留空，其余必填",
+    "default": null
+  },
+  {
+    "name": "LockedChapters",
+    "templates": [
+      "outline_revision"
+    ],
+    "source": "版本中已定稿章号",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "MaxRunes",
+    "templates": [
+      "history_compression"
+    ],
+    "source": "工具参数 MaxRunes",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": 1800
+  },
+  {
+    "name": "Memory",
+    "templates": [
+      "chapter_writing",
+      "fact_check"
+    ],
+    "source": "本场已知记忆，核查时为完整事实记录",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "MemoryMaxTokens",
+    "templates": [
+      "memory_update"
+    ],
+    "source": "工具参数 MemoryMaxTokens",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": 4096
+  },
+  {
+    "name": "ModeNote",
+    "templates": [
+      "book_diagnosis"
+    ],
+    "source": "工具参数 ModeNote",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": "按全书诊断"
+  },
+  {
+    "name": "NewChapterCount",
+    "templates": [
+      "continuation_outline_generation"
+    ],
+    "source": "追加章数",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "NewType",
+    "templates": [
+      "settings_reconciliation"
+    ],
+    "source": "作者确认的新题材",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "NewWritingPOV",
+    "templates": [
+      "settings_reconciliation"
+    ],
+    "source": "作者确认的新视角",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "NewWritingStyle",
+    "templates": [
+      "settings_reconciliation"
+    ],
+    "source": "作者确认的新文风",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "Opening",
+    "templates": [
+      "transition_smoothing"
+    ],
+    "source": "当前章开头",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "OpeningExcerpt",
+    "templates": [
+      "import_meta_analysis"
+    ],
+    "source": "导入正文开篇节选",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "OriginalContent",
+    "templates": [
+      "chapter_revision"
+    ],
+    "source": "待修订章正文",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "Outline",
+    "templates": [
+      "foreshadow_outline_consistency",
+      "foreshadow_planning",
+      "outline_character_check"
+    ],
+    "source": "大纲全文",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "OutlineConstraints",
+    "templates": [
+      "chapter_writing",
+      "fact_check",
+      "writing_conflict_analysis"
+    ],
+    "source": "本章获准发生的事件范围",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "OutlineMaxWords",
+    "templates": [
+      "continuation_outline_generation",
+      "import_chapter_analysis",
+      "outline_revision"
+    ],
+    "source": "工具参数 OutlineMaxWords",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": 300
+  },
+  {
+    "name": "OutlineMinWords",
+    "templates": [
+      "continuation_outline_generation",
+      "import_chapter_analysis",
+      "outline_revision"
+    ],
+    "source": "工具参数 OutlineMinWords",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": 80
+  },
+  {
+    "name": "PrevTail",
+    "templates": [
+      "transition_smoothing"
+    ],
+    "source": "上一章末段",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "PreviousEnding",
+    "templates": [
+      "chapter_writing",
+      "outline_consistency_check"
+    ],
+    "source": "前章可见末段",
+    "required": true,
+    "when_missing": "首章留空，其余必填",
+    "default": null
+  },
+  {
+    "name": "QuotedText",
+    "templates": [
+      "chapter_segment_revision"
+    ],
+    "source": "选中的用户引文",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "RegisteredCharacters",
+    "templates": [
+      "outline_character_check"
+    ],
+    "source": "人物档案中登记的角色",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "SegmentOriginal",
+    "templates": [
+      "chapter_segment_revision"
+    ],
+    "source": "修订起止段原文",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "SettingsText",
+    "templates": [
+      "book_consistency_check",
+      "book_diagnosis"
+    ],
+    "source": "设定、风格与人物",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "StartNum",
+    "templates": [
+      "continuation_outline_generation"
+    ],
+    "source": "续写起始章号",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "StorySynopsis",
+    "templates": [
+      "chapter_writing",
+      "continuation_outline_generation",
+      "foreshadow_planning"
+    ],
+    "source": "本场可见故事梗概",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "StoryType",
+    "templates": [
+      "continuation_outline_generation"
+    ],
+    "source": "设定.type",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "SummaryIndex",
+    "templates": [
+      "book_consistency_check",
+      "book_diagnosis"
+    ],
+    "source": "按章号排序的摘要",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "TargetWords",
+    "templates": [
+      "chapter_writing"
+    ],
+    "source": "作品 target_words_per_chapter 或工具参数",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": 5000
+  },
+  {
+    "name": "TargetWordsMax",
+    "templates": [
+      "chapter_writing"
+    ],
+    "source": "工具按目标与容差计算上限",
+    "required": true,
+    "when_missing": "计算得出",
+    "default": null
+  },
+  {
+    "name": "TargetWordsMin",
+    "templates": [
+      "chapter_writing"
+    ],
+    "source": "工具按目标与容差计算下限",
+    "required": true,
+    "when_missing": "计算得出",
+    "default": null
+  },
+  {
+    "name": "Title",
+    "templates": [
+      "chapter_writing",
+      "continuation_outline_generation",
+      "foreshadow_outline_consistency",
+      "foreshadow_planning",
+      "foreshadow_update",
+      "import_chapter_analysis",
+      "memory_update",
+      "outline_character_check"
+    ],
+    "source": "作品标题",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "UserFeedback",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "outline_revision"
+    ],
+    "source": "作者本次意见",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "VolumeNote",
+    "templates": [
+      "book_consistency_check"
+    ],
+    "source": "工具参数 VolumeNote",
+    "required": true,
+    "when_missing": "优先采用作品配置，缺失用默认值",
+    "default": "核查当前卷"
+  },
+  {
+    "name": "WorldviewContext",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing"
+    ],
+    "source": "本场可见世界规则",
+    "required": false,
+    "when_missing": "缺失用空串",
+    "default": ""
+  },
+  {
+    "name": "WritingPOV",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "continuation_outline_generation"
+    ],
+    "source": "场景视角与作品叙述规则",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  },
+  {
+    "name": "WritingStyle",
+    "templates": [
+      "chapter_revision",
+      "chapter_segment_revision",
+      "chapter_writing",
+      "continuation_outline_generation"
+    ],
+    "source": "设定.writing_style 及生效偏好",
+    "required": true,
+    "when_missing": "缺值时报错",
+    "default": null
+  }
+]
